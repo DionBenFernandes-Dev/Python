@@ -1,0 +1,17 @@
+Python
+
+Goal - to learn about machine learning and AI development and make projects on it
+Projects -
+1. use AI to make project to message Happy Birthday Message to people in my contact list on whatsapp
+2. filtering emails according to importance
+3. garbage cleaner
+4. web scraping
+
+use for me:
+1. ai development
+2. machine learning
+3. api
+4. automation
+5. filtering tasks
+6. filtering emails
+7. web scraping
